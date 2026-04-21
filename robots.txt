@@ -1,0 +1,5 @@
+# https://www.rafihingrenovations.com.my/ — update host if your domain differs
+User-agent: *
+Allow: /
+
+Sitemap: https://www.rafihingrenovations.com.my/sitemap.xml
